@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 36e6b15f55e941544bdc7b29cb8b4123
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 252294
+  packageName: poly church
+  packageVersion: 1.0
+  assetPath: Assets/space_church/Materials/space_church.mat
+  uploadId: 591683

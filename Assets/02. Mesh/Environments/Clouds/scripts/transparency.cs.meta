@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: c64cc1cf386df1741b75559f73465867
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 16574
+  packageName: 3d photorealistic clouds
+  packageVersion: 1.15
+  assetPath: Assets/3d_clouds/scripts/transparency.cs
+  uploadId: 36250

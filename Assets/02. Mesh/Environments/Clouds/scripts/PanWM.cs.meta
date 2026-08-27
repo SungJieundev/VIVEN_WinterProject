@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 0160ee0d5682daa429d74380b2415ae5
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 16574
+  packageName: 3d photorealistic clouds
+  packageVersion: 1.15
+  assetPath: Assets/3d_clouds/scripts/PanWM.cs
+  uploadId: 36250

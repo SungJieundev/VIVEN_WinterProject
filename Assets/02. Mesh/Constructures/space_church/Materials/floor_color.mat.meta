@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: d6e12bbc8921e0e49b2a2378c1d04876
+timeCreated: 1532654078
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 252294
+  packageName: poly church
+  packageVersion: 1.0
+  assetPath: Assets/space_church/Materials/floor_color.mat
+  uploadId: 591683

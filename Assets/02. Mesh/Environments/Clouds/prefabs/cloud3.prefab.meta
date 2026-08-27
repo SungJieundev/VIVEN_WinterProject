@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 75ed73d116593bd4abf703bfca3611b9
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 16574
+  packageName: 3d photorealistic clouds
+  packageVersion: 1.15
+  assetPath: Assets/3d_clouds/prefabs/cloud3.prefab
+  uploadId: 36250

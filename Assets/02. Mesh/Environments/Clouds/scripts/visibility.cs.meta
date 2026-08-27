@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: d734f21e7d0331148b72d1260cc92d1e
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 16574
+  packageName: 3d photorealistic clouds
+  packageVersion: 1.15
+  assetPath: Assets/3d_clouds/scripts/visibility.cs
+  uploadId: 36250

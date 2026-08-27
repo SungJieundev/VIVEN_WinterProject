@@ -1,0 +1,134 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-7106203409308469286
+MonoBehaviour:
+  m_ObjectHideFlags: 11
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  version: 9
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Water_mat_02
+  m_Shader: {fileID: 4800000, guid: f8aab6545a4b0424aa8f533910831a25, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords:
+  - _CREST_FOAM
+  - _FOAM
+  - _FRESNEL
+  - _REFRACTION
+  - _WAVEMODE_NORMALONLY
+  m_InvalidKeywords:
+  - _NORMAL_MAP
+  - _TESSELLATION
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _FoamTexture:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NormalMap:
+        m_Texture: {fileID: 2800000, guid: d29e6ab44a8cd374ca487d0d2445ad81, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ReflectionCubemap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _CrestFoamStrength: 0.5
+    - _CrestFoamThreshold: 0.7
+    - _DepthMaxDistance: 3.1
+    - _DepthPower: 0.76
+    - _EdgeFadeDistance: 1
+    - _EnableCrestFoam: 1
+    - _EnableEnvReflection: 0
+    - _EnableFoam: 1
+    - _EnableFresnel: 1
+    - _EnableGerstnerWaves: 0
+    - _EnableNormalMap: 1
+    - _EnableRefraction: 1
+    - _EnableTessellation: 1
+    - _FoamCutoff: 0.5
+    - _FoamTiling: 10
+    - _FresnelPower: 8.98
+    - _FresnelStrength: 0.131
+    - _IntersectionFoamDistance: 1
+    - _IntersectionFoamStrength: 1
+    - _NormalStrength: 0.11
+    - _NormalTiling1: 0.28
+    - _NormalTiling2: 0.09
+    - _NormalTiling3: 0.18
+    - _ReflectionBlur: 0
+    - _RefractionDistortion: 0.109
+    - _RefractionStrength: 0.42
+    - _Smoothness: 0.644
+    - _TessellationEdgeLength: 20
+    - _TessellationFactor: 1
+    - _TessellationFadeRange: 8.8
+    - _TessellationMaxDistance: 54
+    - _TessellationMinDistance: 3.9
+    - _Wave1Speed: 1
+    - _Wave1Steepness: 0.5
+    - _Wave1Wavelength: 10
+    - _Wave2Speed: 1.5
+    - _Wave2Steepness: 0.3
+    - _Wave2Wavelength: 5
+    - _Wave3Speed: 2
+    - _Wave3Steepness: 0.2
+    - _Wave3Wavelength: 2
+    - _Wave4Speed: 2.5
+    - _Wave4Steepness: 0.15
+    - _Wave4Wavelength: 1
+    - _WaveHeightScale: 0.03
+    - _WaveMode: 1
+    - _WaveNoiseScale: 0.163
+    - _WaveNoiseSpeed: 0.11
+    - _WaveSpeedA: 0.22
+    - _WaveSpeedB: 0.1
+    - _WaveSpeedC: 0.38
+    - _WaveSpeedD: 0.26
+    m_Colors:
+    - _BaseColor: {r: 0.29999998, g: 0.7, b: 0.9, a: 0.8}
+    - _DeepColor: {r: 0.049999982, g: 0.19999996, b: 0.39999998, a: 1}
+    - _FoamColor: {r: 1, g: 1, b: 1, a: 1}
+    - _NormalSpeed1: {r: 0.03, g: 0.02, b: 0, a: 0}
+    - _NormalSpeed2: {r: -0.02, g: 0.03, b: 0, a: 0}
+    - _NormalSpeed3: {r: 0.025, g: -0.01, b: 0, a: 0}
+    - _ReflectionColor: {r: 0.8, g: 0.9, b: 1, a: 1}
+    - _Wave1Direction: {r: 1, g: 0, b: 0, a: 0}
+    - _Wave2Direction: {r: 0.7, g: 0.7, b: 0, a: 0}
+    - _Wave3Direction: {r: -0.5, g: 0.8, b: 0, a: 0}
+    - _Wave4Direction: {r: 0.3, g: -0.6, b: 0, a: 0}
+    - _WaveA1: {r: 1, g: 0, b: 0.3, a: 15}
+    - _WaveA2: {r: 0.7, g: 0.7, b: 0.2, a: 10}
+    - _WaveB1: {r: -0.5, g: 0.8, b: 0.25, a: 6}
+    - _WaveB2: {r: 0.3, g: -0.9, b: 0.2, a: 4}
+    - _WaveC1: {r: 0.8, g: 0.3, b: 0.15, a: 2}
+    - _WaveC2: {r: -0.4, g: 0.6, b: 0.1, a: 1.5}
+    - _WaveD1: {r: 0.5, g: -0.5, b: 0.08, a: 0.8}
+    - _WaveD2: {r: -0.7, g: -0.3, b: 0.05, a: 0.5}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

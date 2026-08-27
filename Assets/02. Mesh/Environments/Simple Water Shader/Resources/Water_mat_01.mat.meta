@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f7bc9b9f04460ab47a35842bd5be0600
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 191449
+  packageName: Simple Water Shader URP
+  packageVersion: 1.0.0
+  assetPath: Assets/IgniteCoders/Simple Water Shader/Resources/Water_mat_01.mat
+  uploadId: 422776

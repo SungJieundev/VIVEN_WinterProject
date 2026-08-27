@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!200 &20000000
+ShaderVariantCollection:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: WaterShaderVariants
+  m_Shaders:
+  - first: {fileID: -6465566751694194690, guid: dd97de70edf8a4141bee758a2efe7ff8, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+      - keywords: _MAIN_LIGHT_SHADOWS _MAIN_LIGHT_SHADOWS_CASCADE
+        passType: 0
+      - keywords: _ADDITIONAL_LIGHTS
+        passType: 0
+      - keywords: _ADDITIONAL_LIGHT_SHADOWS
+        passType: 0
+      - keywords: _SHADOWS_SOFT
+        passType: 0
+      - keywords: _SCREEN_SPACE_OCCLUSION
+        passType: 0
+      - keywords: LIGHTMAP_ON
+        passType: 0
+      - keywords: _ALPHAPREMULTIPLY_ON
+        passType: 0

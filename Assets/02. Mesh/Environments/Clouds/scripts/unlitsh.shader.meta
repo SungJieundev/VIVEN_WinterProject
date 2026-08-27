@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 0a84415f9d95db945a528a53224bddad
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 16574
+  packageName: 3d photorealistic clouds
+  packageVersion: 1.15
+  assetPath: Assets/3d_clouds/scripts/unlitsh.shader
+  uploadId: 36250
